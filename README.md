@@ -11,4 +11,4 @@ The training and inference code will be released upon acceptance of the paper.
 
 ## Dataset
 
-The real-world test dataset is available for download via [Google Drive](https://drive.google.com/drive/folders/1JlQ5VpJrouAxOLtYoCkNRzxA0JSYGS_8?usp=drive_link).
+The real-world test dataset is available on [Hugging Face](https://huggingface.co/datasets/zhao94/NEFPolicy-RealTestset).
